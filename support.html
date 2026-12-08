@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StepVista — Support</title>
+  <style>
+    :root { --bg: #0b0f17; --card: #131a26; --text: #eef2f8; --muted: #9aa7bd; --accent: #38bdf8; --green: #4ade80; --border: rgba(255,255,255,0.08); }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 32px 18px 64px; }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+    .brand { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: #fff; text-decoration: none; }
+    .brand span { color: var(--green); }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { background: rgba(255,255,255,0.06); color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer; font-weight: 600; }
+    .langs button.active { background: var(--accent); color: #06131f; border-color: var(--accent); }
+    main { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 32px; box-shadow: 0 20px 50px rgba(0,0,0,0.4); }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { font-size: 18px; margin: 26px 0 10px; color: var(--accent); }
+    p, li { color: #d7e0ee; font-size: 15px; }
+    ol, ul { padding-left: 20px; }
+    .box { background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); padding: 16px 20px; border-radius: 12px; margin: 18px 0; }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer { margin-top: 28px; text-align: center; color: var(--muted); font-size: 13px; }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./index.html">Step<span>Vista</span></a>
+    <nav class="langs" aria-label="Language switcher">
+      <button data-lang="en">English</button>
+      <button data-lang="zh-Hant">繁體中文</button>
+      <button data-lang="zh-Hans">简体中文</button>
+      <button data-lang="ja">日本語</button>
+      <button data-lang="ko">한국어</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="lang-section" data-lang="en">
+      <h1>Support &amp; Quick Start</h1>
+      <div class="meta">StepVista (Apple TV) &amp; StepVista Watch (Apple Watch)</div>
+      <h2>How to Pair Apple Watch with Apple TV</h2>
+      <ol>
+        <li>Install <strong>StepVista</strong> on Apple TV (tvOS 17+) and <strong>StepVista Watch</strong> from the App Store on Apple Watch (watchOS 10+).</li>
+        <li>Make sure both Apple TV and Apple Watch are on the same home Wi-Fi network, and allow <strong>Local Network</strong> permission on both devices.</li>
+        <li>Open StepVista on Apple TV, then open StepVista Watch on your wrist. Your Watch automatically discovers Apple TV within seconds.</li>
+        <li>Tap <strong>Play</strong> on Apple Watch to start your synced indoor walk / slow jog, or press Play on Siri Remote to walk standalone without a Watch.</li>
+      </ol>
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li><strong>Watch cannot find Apple TV:</strong> Open the connection sheet on Apple Watch (turn Digital Crown / tap broadcast icon) and tap <em>Auto Search</em>, or enter the local IP address shown on your Apple TV.</li>
+        <li><strong>Heart rate shows "--":</strong> Wear your Apple Watch snugly one finger above your wrist bone and ensure HealthKit permissions are enabled in Watch Settings &gt; Health.</li>
+        <li><strong>Using without Apple TV:</strong> Tap the Standalone Start button on Apple Watch to record your indoor slow-jogging workout directly to Apple Health.</li>
+      </ul>
+      <div class="box">
+        <strong>Contact Support:</strong><br>
+        Email: <a href="mailto:chen.potsun@msa.hinet.net" style="color:#4ade80;">chen.potsun@msa.hinet.net</a><br>
+        <span style="font-size:13px;color:#9aa7bd;">(Please include your tvOS / watchOS version and a brief description of your issue.)</span>
+      </div>
+    </section>
+
+    <section class="lang-section" data-lang="zh-Hant">
+      <h1>技術支援與快速上手</h1>
+      <div class="meta">StepVista（Apple TV）與 StepVista 手錶伴侶（Apple Watch）</div>
+      <h2>如何連線 Apple Watch 與 Apple TV</h2>
+      <ol>
+        <li>分別於 Apple TV（tvOS 17+）安裝 <strong>StepVista</strong>，並於 Apple Watch 上的 App Store（watchOS 10+）免費安裝 <strong>StepVista 手錶伴侶</strong>。</li>
+        <li>確認 Apple TV 與 Apple Watch 位於相同家用 Wi-Fi 網路，並在雙端允許「<strong>區域網路</strong>」存取權限。</li>
+        <li>先開啟 Apple TV 版 StepVista，再抬腕開啟手錶端 App，系統會於數秒內透過 Bonjour 自動發現電視。</li>
+        <li>在手錶按下 <strong>開始</strong> 即可同步大螢幕心率與步頻；若未配戴手錶，也可直接按 Siri Remote 播放鍵啟動電視單機漫遊。</li>
+      </ol>
+      <h2>常見問題排除</h2>
+      <ul>
+        <li><strong>手錶搜尋不到 Apple TV：</strong>請在手錶開啟連線設定頁點擊「自動搜尋」，或輸入電視畫面上顯示的區域網路 IP 位址進行直連（若路由器阻擋 mDNS 廣播時特別有效）。</li>
+        <li><strong>心率未顯示或偶爾中斷：</strong>請將 Apple Watch 佩戴於腕骨上方約一指寬處並保持適度貼合，同時確認「設定 &gt; 健康 &gt; StepVista」已開啟心率讀取權限。</li>
+        <li><strong>無 Apple TV 時單獨使用手錶：</strong>可點擊手錶端的「單機開始」按鈕，獨立記錄 180 BPM 超慢跑並寫入 Apple「健康」App。</li>
+      </ul>
+      <div class="box">
+        <strong>聯絡開發者支援：</strong><br>
+        Email: <a href="mailto:chen.potsun@msa.hinet.net" style="color:#4ade80;">chen.potsun@msa.hinet.net</a><br>
+        <span style="font-size:13px;color:#9aa7bd;">（來信請註明您的 tvOS / watchOS 版本與問題描述，我們將盡速回覆。）</span>
+      </div>
+    </section>
+
+    <section class="lang-section" data-lang="zh-Hans">
+      <h1>技术支持与快速上手</h1>
+      <div class="meta">StepVista（Apple TV）与 StepVista 手表伴侣（Apple Watch）</div>
+      <h2>如何连接 Apple Watch 与 Apple TV</h2>
+      <ol>
+        <li>分别在 Apple TV（tvOS 17+）安装 <strong>StepVista</strong>，并在 Apple Watch 的 App Store（watchOS 10+）免费安装 <strong>StepVista 手表伴侣</strong>。</li>
+        <li>确保 Apple TV 与 Apple Watch 位于同一家庭 Wi-Fi 网络，并在两端允许“<strong>本地网络</strong>”权限。</li>
+        <li>先打开 Apple TV 端 StepVista，再打开手表端 App，系统将在数秒内自动发现电视。</li>
+        <li>在手表点击 <strong>开始</strong> 即可同步大屏心率与步频；无手表时也可直接用遥控器启动电视单机漫游。</li>
+      </ol>
+      <h2>常见问题排查</h2>
+      <ul>
+        <li><strong>手表搜不到 Apple TV：</strong>请在手表连接页点击“自动搜索”，或手动输入电视显示的局域网 IP 地址直连。</li>
+        <li><strong>心率未显示：</strong>请将手表佩戴于腕骨上方约一指宽并保持贴合，并确认已开启健康权限。</li>
+      </ul>
+      <div class="box">
+        <strong>联系支持：</strong><br>
+        Email: <a href="mailto:chen.potsun@msa.hinet.net" style="color:#4ade80;">chen.potsun@msa.hinet.net</a>
+      </div>
+    </section>
+
+    <section class="lang-section" data-lang="ja">
+      <h1>サポート・クイックスタート</h1>
+      <div class="meta">StepVista（Apple TV）＆ StepVista Watch（Apple Watch）</div>
+      <h2>Apple Watch と Apple TV の接続方法</h2>
+      <ol>
+        <li>Apple TV（tvOS 17+）に <strong>StepVista</strong>、Apple Watch の App Store（watchOS 10+）に <strong>StepVista Watch</strong> をインストールします。</li>
+        <li>両デバイスを同じ Wi-Fi ネットワークに接続し、「<strong>ローカルネットワーク</strong>」権限を許可してください。</li>
+        <li>Apple TV で StepVista を開いた後、Apple Watch でアプリを起動すると数秒以内に自動接続されます。</li>
+        <li>Apple Watch で<strong>スタート</strong>をタップするとリアルタイム心拍数・ケイデンスが同期されます（Apple TV 単体でも利用可能です）。</li>
+      </ol>
+      <h2>トラブルシューティング</h2>
+      <ul>
+        <li><strong>Apple TV が見つからない場合：</strong>Apple Watch の接続画面から「自動検索」を押すか、Apple TV のローカル IP アドレスを手動入力してください。</li>
+        <li><strong>心拍数が表示されない場合：</strong>手首の骨から指1本分上に密着させて装着し、ヘルスケア権限が有効かご確認ください。</li>
+      </ul>
+      <div class="box">
+        <strong>お問い合わせ：</strong><br>
+        Email: <a href="mailto:chen.potsun@msa.hinet.net" style="color:#4ade80;">chen.potsun@msa.hinet.net</a>
+      </div>
+    </section>
+
+    <section class="lang-section" data-lang="ko">
+      <h1>고객 지원 및 빠른 시작</h1>
+      <div class="meta">StepVista (Apple TV) &amp; StepVista 워치 (Apple Watch)</div>
+      <h2>Apple Watch와 Apple TV 연결 방법</h2>
+      <ol>
+        <li>Apple TV(tvOS 17+)에 <strong>StepVista</strong>를, Apple Watch App Store(watchOS 10+)에 <strong>StepVista 워치</strong>를 설치하세요.</li>
+        <li>두 기기가 동일한 Wi-Fi 네트워크에 연결되어 있는지 확인하고 <strong>로컬 네트워크</strong> 권한을 허용하세요.</li>
+        <li>Apple TV에서 StepVista를 연 뒤 Apple Watch 앱을 실행하면 몇 초 내에 자동으로 TV를 검색합니다.</li>
+        <li>Apple Watch에서 <strong>시작</strong>을 탭하면 실시간 심박수와 케이던스가 동기화됩니다(Apple TV 단독 실행도 지원).</li>
+      </ol>
+      <h2>문제 해결</h2>
+      <ul>
+        <li><strong>Apple TV를 찾지 못하는 경우:</strong> Apple Watch 연결 화면에서 자동 검색을 누르거나 Apple TV의 로컬 IP 주소를 직접 입력하세요.</li>
+        <li><strong>심박수가 표시되지 않는 경우:</strong> 손목뼈 위 손가락 한 마디 위치에 밀착 착용하고 건강 앱 권한이 허용되었는지 확인하세요.</li>
+      </ul>
+      <div class="box">
+        <strong>문의 이메일:</strong><br>
+        Email: <a href="mailto:chen.potsun@msa.hinet.net" style="color:#4ade80;">chen.potsun@msa.hinet.net</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 StepVista &bull; <a href="./index.html">Home</a> &bull; <a href="./privacy.html">Privacy Policy</a>
+  </footer>
+</div>
+
+<script>
+  const buttons = document.querySelectorAll('.langs button');
+  const sections = document.querySelectorAll('.lang-section');
+  function setLang(lang) {
+    const valid = ['en', 'zh-Hant', 'zh-Hans', 'ja', 'ko'];
+    const target = valid.includes(lang) ? lang : 'en';
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.lang === target));
+    sections.forEach(s => s.classList.toggle('active', s.dataset.lang === target));
+    document.documentElement.lang = target;
+  }
+  buttons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  const urlLang = new URLSearchParams(location.search).get('lang');
+  const nav = (navigator.language || 'en').toLowerCase();
+  const autoLang = urlLang || (nav.startsWith('zh-tw') || nav.startsWith('zh-hk') || nav.startsWith('zh-hant') ? 'zh-Hant' : nav.startsWith('zh') ? 'zh-Hans' : nav.startsWith('ja') ? 'ja' : nav.startsWith('ko') ? 'ko' : 'en');
+  setLang(autoLang);
+</script>
+</body>
+</html>
